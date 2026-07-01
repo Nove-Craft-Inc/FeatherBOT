@@ -1,4 +1,4 @@
-# VoryxRewards
+# VoryxRewards !
 
 VoryxRewards es un bot de Discord que recompensa la actividad real de la comunidad con **VoryxCoins** en VoryxHost Control Panel.
 
