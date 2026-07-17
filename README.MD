@@ -1,6 +1,6 @@
-# VoryxRewards !!!!!!!
+# Feather Bot Add-On to FeatherPanel
 
-VoryxRewards es un bot de Discord que recompensa la actividad real de la comunidad con **VoryxCoins** en VoryxHost Control Panel.
+Feather Bot es un bot de Discord que recompensa la actividad real de la comunidad con **una moneda** configurada usando BillingCore de FeatherPanel.
 
 El objetivo es simple: participar en el servidor, reclamar recompensas diarias, conversar en los canales correctos y estar activo en voz para avanzar de nivel y ganar monedas.
 
